@@ -77,9 +77,8 @@ Ayoub_cv/
  
 | Lien | URL |
 |---|---|
-| 🌐 **Site GitHub Pages** | https://elaayadi-ayoub.github.io/ayoub-cv/ |
-| 📦 **Dépôt GitHub** | https://github.com/elaayadi-ayoub/ayoub-cv |
-| 💼 **LinkedIn** | https://www.linkedin.com/in/elaayadi-ayoub |
+| 🌐 **Site GitHub Pages** | https://ayoub-elaayadi-netizen.github.io/Mon_en-ligne_cv/ |
+| 📦 **Dépôt GitHub** | https://github.com/ayoub-elaayadi-netizen/Mon_en-ligne_cv |
  
 ---
  
